@@ -1,0 +1,10 @@
+Variáveis e tipos primitivos:
+- int, float, str, bool
+Controle de fluxo:
+- if/elif/else, for, while
+Exemplo:
+    x = 10
+    if x > 0:
+        print("positivo")
+    for i in range(3):
+        print(i)
